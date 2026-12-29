@@ -8,7 +8,7 @@
   },
   "compilerVersion": 1,
   "gateVersion": 1,
-  "sourceConfigDigest": "8c2ed03b030c0de7e63ae13df5217098e0ce0480f22baebfa7cc6e96bdec6096",
+  "sourceConfigDigest": "004cbef551afafb074c78dfb313c20e80a59adbe2e871834b18f94fefdbff43c",
   "rulePaths": [
     "Tool/Loon/Rule/1PasswordUS.list",
     "Tool/Loon/Rule/AI.list",
